@@ -426,8 +426,4 @@ mvn exec:java -Dexec.mainClass="org.example.Main"
 6. **工艺向量字段需与业务口径保持一致。** 当前向量未包含 `screwSpeedAux` 与 `productionSpeed`，若业务要求完整 9 维参数向量，应同步修改 `getNewVectorKey()` 与 SQL 中的 `CONCAT(...)`。
 7. **定量 / 定性综合评分权重当前固定为 0.5 / 0.5。** 如需适应不同检验项目重要性，可将权重改为配置项。
 
----
 
-## 10. License
-
-本项目为课程实践项目，仅供学习、实验报告撰写与课程交流使用。
